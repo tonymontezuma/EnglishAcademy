@@ -22,5 +22,5 @@ Salas são privadas. Convites devem usar tokens aleatórios com hash no banco, e
 5. Definir fórmula justa e período de competição; criar conquistas.
 6. Testar em celulares, validar fluxo completo e configurar preview Vercel antes de produção.
 
-## Registro inicial de aulas
-O estudante registra manualmente a data, a duração opcional e um resumo da prática. O dashboard mostra a quantidade total e as dez aulas mais recentes. O portal não importa conversas do ChatGPT nem verifica automaticamente a prática relatada. A inserção utiliza a sessão do usuário e uma política RLS que limita registros ao próprio estudante. Esses registros não geram XP, conquistas ou pontuação nas salas; as regras de competição continuam pendentes.
+## Integração de aulas
+A solução de registro automático a partir do ChatGPT está em investigação. A gravação manual e o envio de dados por apps não estão habilitados; não há importação automática de conversas. A compatibilidade com o ChatGPT Grátis, dispositivos móveis e autorizações do aluno precisa ser comprovada antes da implementação. XP, conquistas e pontuação nas salas continuam pendentes.

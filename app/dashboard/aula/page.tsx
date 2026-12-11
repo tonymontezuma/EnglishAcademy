@@ -12,7 +12,7 @@ export default async function Aula() {
   if (!client) return <main className="mx-auto max-w-xl p-8"><p>O acesso ainda não está configurado.</p><Link href="/" className="underline">Voltar ao início</Link></main>;
   const {data: {user}, error} = await client.auth.getUser();
   if (error || !user) redirect('/entrar');
-  const instructions = await readFile(path.join(process.cwd(), 'public/institucional/instrucoes-professor-v1.0.txt'), 'utf8');
+  const instructions = await readFile(path.join(process.cwd(), 'public/institucional/instrucoes-professor-v1.1.txt'), 'utf8');
 
   return <main className="mx-auto max-w-3xl px-5 py-8"><Link href="/dashboard" className="inline-flex min-h-11 items-center font-bold text-emerald-700">← Voltar ao painel</Link><header className="mt-6"><p className="text-xs font-bold uppercase tracking-widest text-emerald-700">Sua jornada</p><h1 className="mt-3 text-3xl font-bold sm:text-4xl">Comece sua aula</h1><p className="mt-4 leading-7 text-slate-600">Leia todas as instruções antes de clicar nos botões. Seu professor particular estará no ChatGPT <strong>Grátis</strong>, conforme os limites de uso disponíveis.</p></header><ol className="mt-8 space-y-4">
     <li className="rounded-2xl border border-emerald-100 bg-white p-6"><h2 className="text-lg font-bold">01 · Abra o ChatGPT</h2><p className="mt-2 text-slate-600">Entre na sua conta e abra a página de projetos.</p><a href="https://chatgpt.com/projects" target="_blank" rel="noopener noreferrer" className="mt-4 inline-flex min-h-12 items-center rounded-full bg-emerald-600 px-6 font-bold text-white">Abrir projetos ↗</a></li>

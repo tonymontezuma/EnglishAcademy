@@ -7,3 +7,5 @@
 @media(prefers-reduced-motion:reduce){.flow-image[src$=".gif"]{display:none}}
 
 .access-options{display:grid;gap:.75rem;margin-top:1.25rem}.access-options details{border:1px solid var(--line);border-radius:.65rem;background:var(--pale);padding:1rem;min-width:0}.access-options summary{display:flex;align-items:center;justify-content:space-between;gap:.5rem;min-height:2.75rem;cursor:pointer;list-style:none;font-weight:800;font-size:.85rem;line-height:1.4}.access-options summary::-webkit-details-marker{display:none}.access-options summary::after{content:"+";font-size:1.25rem;color:var(--green)}.access-options details[open] summary::after{content:"−"}.access-options summary:focus-visible{outline:3px solid #086c4c;outline-offset:3px}@media(min-width:700px){.access-options{grid-template-columns:repeat(3,minmax(0,1fr));align-items:start}}
+
+.store-links{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0}.store-links a{display:inline-flex;align-items:center;min-height:2.75rem;padding:.5rem .75rem;border:1px solid var(--green);border-radius:.5rem;color:var(--ink);font-size:.8rem;font-weight:700}.store-links a:focus-visible{outline:3px solid #086c4c;outline-offset:3px}

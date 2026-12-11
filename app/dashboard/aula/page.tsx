@@ -20,5 +20,5 @@ export default async function Aula() {
     <li className="rounded-2xl border border-emerald-100 bg-white p-6"><h2 className="text-lg font-bold">03 · Crie um novo chat no projeto</h2><p className="mt-2 text-slate-600">Abra o menu de três pontinhos do projeto e escolha Novo chat. A aparência pode variar.</p></li>
     <li className="rounded-2xl border border-emerald-100 bg-white p-6"><h2 className="text-lg font-bold">04 · Copie as instruções abaixo</h2><p className="mt-2 text-slate-600">Elas explicam a metodologia ao seu professor.</p><TeacherInstructions instructions={instructions}/></li>
     <li className="rounded-2xl border border-emerald-100 bg-white p-6"><h2 className="text-lg font-bold">05 · Cole e comece a estudar</h2><p className="mt-2 text-slate-600">Volte ao novo chat, cole as instruções e envie. Seu professor dará as boas-vindas e perguntará seu objetivo.</p></li>
-  </ol></main>;
+  </ol><p className="mt-6 rounded-2xl border border-emerald-100 bg-white p-6 leading-7 text-slate-600">Anúncios podem aparecer durante a conversa por texto no ChatGPT. Você é livre para clicar e conhecer outras opções, mas nossas aulas acontecem integralmente nesta conversa.</p></main>;
 }
